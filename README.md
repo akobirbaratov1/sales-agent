@@ -87,3 +87,7 @@ database.py  # SQLite layer (pipelines, leads, agent logs)
 ## License
 
 MIT — use it, learn from it, build on it.
+
+---
+**Built by [Entercore Systems](https://entercoresystems.com)** — 11 AI & full-stack engineers shipping production AI agents in 2-week fixed-price pilots.  
+Need this architecture adapted to your CRM, ERP, or internal data? [Book a free 1-hour scoping call](https://entercoresystems.com) or email `hello@entercoresystems.com`.
